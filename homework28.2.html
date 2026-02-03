@@ -1,0 +1,150 @@
+<html>
+    <body>
+        <h2>same answer of different codes</h2>
+        <h3>javascript Async / await</h3>
+        <strong>
+            <h5>the script code</h5>
+       
+       
+      
+            async function add(a,b) {
+                let response = await a + b;
+                display (response);
+            }
+            function display(some) {
+               document.getElementById("result").innerHTML = some; 
+            }
+            add(5, 5);
+        
+   </strong>
+        <h1 id="result"></h1>
+        <script>
+            async function add(a,b) {
+                let response = await a + b;
+                display (response);
+            }
+            function display(some) {
+               document.getElementById("result").innerHTML = some; 
+            }
+            add(5, 5);
+        </script>
+       
+<h2>another type</h2>
+<h3>JavaScript Promise</h3>
+<p>function myDisplayer(some) {
+
+document.getElementById("demo").innerHTML = some;
+
+}
+
+function sum(a,b){
+
+var sum = a + b;
+
+myDisplayer(sum);
+
+}
+
+let myPromise = new Promise(function(myResolve, myReject) {
+
+let x = 0; // some code (try to change x to 5)
+
+
+if (x == 0) {
+
+myResolve("OK"); // when successful
+
+} else {
+
+myReject("Error"); // when error
+
+}
+
+});
+
+// consuming code - must wait for fulfilled promise
+
+myPromise.then(
+
+function(value) { sum(5,5); }, // code is successful
+
+function(error) { sum(error); } // code is error
+
+);</p>
+<p id="demo"></p>
+
+<script>
+
+function myDisplayer(some) {
+
+document.getElementById("demo").innerHTML = some;
+
+}
+
+function sum(a,b){
+
+var sum = a + b;
+
+myDisplayer(sum);
+
+}
+
+let myPromise = new Promise(function(myResolve, myReject) {
+
+let x = 0; // some code (try to change x to 5)
+
+
+if (x == 0) {
+
+myResolve("OK"); // when successful
+
+} else {
+
+myReject("Error"); // when error
+
+}
+
+});
+
+// consuming code - must wait for fulfilled promise
+
+myPromise.then(
+
+function(value) { sum(5,5); }, // code is successful
+
+function(error) { sum(error); } // code is error
+
+);
+</script>
+<h2>another type</h2>
+<h3>JavaScript Callbacks</h3>
+<p>Do a calculation and then display the result.</p>
+<p>
+    function myDisplayer(value) {
+document.getElementById("result").innerHTML = value;
+}
+
+function myCalculator (num1, num2, myCallback) {
+let sum = num1 + num2;
+myCallback(sum);
+}
+
+myCalculator (5, 5, myDisplayer);</p>
+<p id="result"></p>
+<script>
+function myDisplayer(value) {
+document.getElementById("result").innerHTML = value;
+}
+
+function myCalculator (num1, num2, myCallback) {
+let sum = num1 + num2;
+myCallback(sum);
+}
+
+myCalculator (5, 5, myDisplayer);
+</script>
+</body>
+
+</html>
+   
+    
